@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="10dp"
+    android:orientation="vertical"
+    tools:context=".videoCreate">
+
+    <VideoView
+        android:layout_width="400dp"
+        android:layout_height="300dp"
+        android:id="@+id/videoview_main"
+        android:layout_gravity="center"
+        android:fitsSystemWindows="true"
+        android:backgroundTint="#000"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="20dp"
+        android:layout_gravity="center" >
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Choose Video"
+            android:clickable="true"
+            android:onClick="ChooseVideo"
+            android:textSize="25dp"
+            android:textStyle="bold"
+            android:layout_marginRight="20dp"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Foodzie"
+            android:clickable="true"
+            android:onClick="ShowVideo"
+            android:layout_marginRight="20dp"
+            android:textSize="25dp"
+            android:textStyle="bold"
+            />
+
+
+
+    </LinearLayout>
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Video Title"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:id="@+id/textview_title"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#97C7CD"
+        android:textColor="#000"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Video Description, Place , City"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:id="@+id/textview_desc"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#97C7CD"
+        android:textColor="#000"/>
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/button_upload"
+        android:layout_margin="20dp"
+        android:layout_gravity="center"
+        android:textStyle="bold"
+        android:text="Upload"/>
+
+    <ProgressBar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+        android:indeterminate="true"
+        android:indeterminateTint="#DC8F77"
+        android:visibility="invisible"
+        android:id="@+id/progress_main"/>
+
+
+</LinearLayout>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent"
+    android:background="#FFFADC"
+    tools:context=".MainActivity">
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_marginTop="10dp"
+        android:id="@+id/update_news"
+        android:text="Update News"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:textSize="20dp"
+        android:backgroundTint="#254CFF00"
+        />
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:text="Verify Videos"
+        android:textColor="@color/black"
+        android:id="@+id/verify_videos"
+        android:textStyle="bold"
+        android:textSize="20dp"
+        android:backgroundTint="#254CFF00"
+        android:layout_marginTop="10dp"
+        />
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:text="Verify News FROM owner"
+        android:textColor="@color/black"
+        android:id="@+id/user_news"
+        android:textStyle="bold"
+        android:textSize="20dp"
+        android:backgroundTint="#254CFF00"
+        android:layout_marginTop="10dp"
+        />
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:text="USERS DATA"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:textSize="20dp"
+        android:id="@+id/user_data"
+        android:backgroundTint="#254CFF00"
+        android:layout_marginTop="10dp"
+        />
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:text="OWNERS DATA"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:id="@+id/owners_data"
+        android:textSize="20dp"
+        android:backgroundTint="#254CFF00"
+        android:layout_marginTop="10dp"
+        />
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:text="OWNERS DOCUMENTS"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:textSize="20dp"
+        android:id="@+id/owners_docs"
+        android:backgroundTint="#254CFF00"
+        android:layout_marginTop="10dp"
+        />
+
+</LinearLayout>

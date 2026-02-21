@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#DDCEFF"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:orientation="horizontal"
+        android:background="#FFFFFF"
+        android:weightSum="4">
+
+        <TextView
+            android:id="@+id/videobtn"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:clickable="true"
+            android:layout_weight="1"
+            android:textSize="18dp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:background="@drawable/rectangle"
+            android:padding="2dp"
+            android:text="CREATE VIDEO"
+            android:textColor="#090909"
+            />
+
+        <TextView
+            android:id="@+id/newsbtn"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:clickable="true"
+            android:layout_weight="1"
+            android:textSize="18dp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="2dp"
+            android:text="CREATE NEWS"
+            android:background="@drawable/rectangle"
+            android:textColor="#090909"
+            />
+
+        <TextView
+            android:id="@+id/updatePrice"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:gravity="center"
+            android:padding="2dp"
+            android:textStyle="bold"
+            android:textSize="18dp"
+            android:text="UPDATE PRICE"
+            android:textColor="#090909"
+            android:background="@drawable/rectangle"
+            />
+
+        <TextView
+            android:id="@+id/profile"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:clickable="true"
+            android:layout_weight="1"
+            android:textSize="18dp"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:padding="2dp"
+            android:background="@drawable/rectangle"
+            android:text="PROFILE"
+            android:textColor="#090909"
+            />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#DDDFED">
+
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+        </androidx.recyclerview.widget.RecyclerView>
+
+    </LinearLayout>
+
+
+
+</LinearLayout>

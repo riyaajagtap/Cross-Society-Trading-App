@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "889461884378",
+    "firebase_url": "https://cross-society-trading-default-rtdb.firebaseio.com",
+    "project_id": "cross-society-trading",
+    "storage_bucket": "cross-society-trading.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:889461884378:android:5aeba928bec41f4028ece3",
+        "android_client_info": {
+          "package_name": "com.example.admincst"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "889461884378-2j4l7fec5o1ndcdhj2586r6ocl8qqjjo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0TrBExkbx3taeHqRw_WbUJ3Cfkf8v31g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "889461884378-2j4l7fec5o1ndcdhj2586r6ocl8qqjjo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:889461884378:android:dbf63a4eefc5294f28ece3",
+        "android_client_info": {
+          "package_name": "com.example.crosssocietytrading"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "889461884378-2j4l7fec5o1ndcdhj2586r6ocl8qqjjo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0TrBExkbx3taeHqRw_WbUJ3Cfkf8v31g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "889461884378-2j4l7fec5o1ndcdhj2586r6ocl8qqjjo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:889461884378:android:6b15d195ba75097028ece3",
+        "android_client_info": {
+          "package_name": "com.example.ownermodulecst"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "889461884378-2j4l7fec5o1ndcdhj2586r6ocl8qqjjo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0TrBExkbx3taeHqRw_WbUJ3Cfkf8v31g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "889461884378-2j4l7fec5o1ndcdhj2586r6ocl8qqjjo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

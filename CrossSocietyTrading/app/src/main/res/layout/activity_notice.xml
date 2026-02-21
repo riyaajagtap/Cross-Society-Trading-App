@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/whiteTextColor"
+    android:focusableInTouchMode="true"
+    android:gravity="center"
+    android:layout_gravity="center"
+   >
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="-61dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="60dp"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp">
+
+                <TextView
+                    android:layout_width="160dp"
+                    android:layout_height="150dp"
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentLeft="true"
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginLeft="4dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginEnd="190dp"
+                    android:fontFamily="@font/graduate"
+                    android:text="Terms \n   and \nCondition"
+                    android:textColor="@color/black"
+                    android:textSize="30dp"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:layout_width="190dp"
+                    android:layout_height="150dp"
+                    android:layout_alignParentTop="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_marginTop="2dp"
+                    android:src="@drawable/cotrade" />
+            </RelativeLayout>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginRight="5dp"
+                app:cardBackgroundColor="@color/register_bk_color"
+                app:cardCornerRadius="20dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginRight="5dp"
+                    android:orientation="vertical">
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/textInputName"
+                        style="@style/parent">
+
+                        <TextView
+                            android:id="@+id/noticeText0"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="7dp"
+                            android:layout_marginRight="7dp"
+                            android:text="Welcome to 'Organic Farming Application' Terms of Use! We are truly excited to have you. Thank you for choosing to use our services."
+                            android:textColor="@color/contentTextColor"
+                            android:textSize="16dp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/noticeText"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="7dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginRight="7dp"
+                            android:text="Below we have listed important legal terms that apply to anyone who visits our website or uses our services."
+                            android:textColor="@color/contentTextColor"
+                            android:textSize="16dp" />
+
+                        <TextView
+                            android:id="@+id/noticeText1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="7dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginRight="7dp"
+                            android:text="1.1. Our Purpose"
+                            android:textColor="@color/contentTextColor"
+                            android:textSize="15dp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/noticeText2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="7dp"
+                            android:layout_marginRight="7dp"
+                            android:layout_marginTop="10dp"
+                            android:text="Our services offer our users to plant crops in an organic way easily by providing guidance from authentic sources as well as sell those to various other needy people. This decreases the knowledge gap and is a platform for people wanting to buy organic products and crops."
+                            android:textColor="@color/contentTextColor"
+                            android:textSize="14dp" />
+
+                        <TextView
+                            android:id="@+id/noticeText3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="7dp"
+                            android:layout_marginRight="7dp"
+                            android:layout_marginTop="10dp"
+                            android:text="1.2. User User Account"
+                            android:textColor="@color/contentTextColor"
+                            android:textSize="15dp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/noticeText4"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="7dp"
+                            android:layout_marginRight="7dp"
+                            android:layout_marginTop="10dp"
+                            android:text="In order to access and use certain sections and features of our application, you must first register and create an account. If anyone other than yourself accesses your User Account and/or any of your User Platforms’ settings, they may perform any actions available to you , make changes to your User Platform(s) and User Account, and accept any legal terms available therein, make various representations and warranties and more – and all such activities will be deemed to have occurred on your behalf and in your name. Therefore, we strongly encourage you to keep the log-in credentials of your User Account confidential."
+                            android:textColor="@color/contentTextColor"
+                            android:textSize="14dp" />
+
+                        <TextView
+                            android:id="@+id/noticeText5"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="7dp"
+                            android:layout_marginRight="7dp"
+                            android:layout_marginTop="10dp"
+                            android:text="1.3. Privacy"
+                            android:textColor="@color/contentTextColor"
+                            android:textSize="15dp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/noticeText6"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="7dp"
+                            android:layout_marginRight="7dp"
+                            android:layout_marginTop="10dp"
+                            android:text="The personal information or data provided to us by you during the course of usage of Organic Farming Application will be treated as strictly confidential and in accordance with the Privacy Notice and applicable laws and regulations."
+                            android:textColor="@color/contentTextColor"
+                            android:textSize="14dp" />
+
+                        <TextView
+                            android:id="@+id/noticeText7"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="7dp"
+                            android:layout_marginRight="7dp"
+                            android:layout_marginTop="10dp"
+                            android:text="1.4. Your Conduct"
+                            android:textColor="@color/contentTextColor"
+                            android:textSize="15dp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/noticeText8"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="7dp"
+                            android:layout_marginRight="7dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginBottom="10dp"
+                            android:text="You must not use the website in any way that causes, or is likely to cause, the website or access to it to be interrupted, damaged or impaired in any way. You must use the application for lawful purposes only."
+                            android:textColor="@color/contentTextColor"
+                            android:textSize="14dp" />
+
+
+                    </com.google.android.material.textfield.TextInputLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <CheckBox
+                android:id="@+id/checkbox1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp"
+                android:checked="false"
+                android:selectAllOnFocus="false"
+                android:text="I accept the above mentioned Terms and Conditions"
+                android:textAllCaps="false"
+                android:textColorHighlight="#030000"
+                android:textColorHint="#070000"
+                android:textColorLink="#0E0101"
+                android:textCursorDrawable="@android:drawable/checkbox_on_background"
+                android:textIsSelectable="false"
+                android:textSize="12dp"
+                android:textStyle="bold" />
+
+            <br.com.simplepass.loading_button_lib.customViews.CircularProgressButton
+                android:id="@+id/SubmitButton"
+                style="@style/loginButton"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="@dimen/loginViewsMargin"
+                android:layout_marginBottom="10dp"
+                android:text="Submit"
+                android:textSize="20dp"
+                app:initialCornerAngle="20dp"
+                app:spinning_bar_color="#FFF"
+                app:spinning_bar_padding="6dp"
+                app:spinning_bar_width="4dp"
+                tools:ignore="MissingClass" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="7dp"
+                android:layout_marginRight="7dp"
+                android:text="________________________________________________________________________________________________"
+                android:textSize="16dp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>
